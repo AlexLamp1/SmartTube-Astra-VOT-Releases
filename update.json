@@ -1,14 +1,15 @@
 {
   "package": {
     "downloadUrlList": [
-      "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.16.apk"
+      "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.17.apk"
     ]
   },
-  "33.07.16": {
-    "versionCode": 2520,
+  "33.07.17": {
+    "versionCode": 2521,
     "changelog": [
-      "Тестовый канал обновлений через GitHub.",
-      "Исправлено отображение версии в разделе «О приложении»."
+      "Запоминание перевода для 1000 роликов после начала воспроизведения озвучки.",
+      "При повторном открытии ролика включается готовая улучшенная озвучка. Ручное отключение и досмотр удаляют отметку.",
+      "Переключатель памяти доступен по долгому нажатию на кнопку перевода."
     ]
   }
 }
