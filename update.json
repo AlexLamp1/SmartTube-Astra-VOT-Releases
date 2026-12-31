@@ -1,14 +1,14 @@
 {
   "package": {
     "downloadUrlList": [
-      "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.19.apk"
+      "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.20.apk"
     ]
   },
-  "33.07.19": {
-    "versionCode": 2523,
+  "33.07.20": {
+    "versionCode": 2524,
     "changelog": [
-      "Исправлено сохранение отметки после запуска озвучки Яндекса.",
-      "При возврате к ролику сначала проверяется кеш готового перевода."
+      "Экспериментальный перевод комментариев на русский через YouTube.",
+      "Вверху комментариев нажмите «Перевести». Повторное нажатие вернёт оригинал."
     ]
   }
 }
