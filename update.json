@@ -1,0 +1,14 @@
+{
+  "package": {
+    "downloadUrlList": [
+      "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.16.apk"
+    ]
+  },
+  "33.07.16": {
+    "versionCode": 2520,
+    "changelog": [
+      "Тестовый канал обновлений через GitHub.",
+      "Исправлено отображение версии в разделе «О приложении»."
+    ]
+  }
+}
