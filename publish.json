@@ -1,23 +1,24 @@
 {
-  "version": "33.07.16",
-  "sha256": "e0b46c208b2b96332547c29863be9b49acdbe36d65253d072560fb7315a1d599",
+  "version": "33.07.17",
+  "sha256": "f26f4e5caa2ac40ed6774af228293c27bfc3569867c844285bc0d3522cf2f2f9",
   "parts": [
-    "ce1f15cdba1de53745535833c5859aaff937efbb",
-    "14ffd9f46f2cb2070461228faf960793564c789b",
-    "2f3ddfe52de0ba75761ba7e55be1d4e7f491281b",
-    "04a55161ac9ddfc058b12b56db18d81d815388ce"
+    "ca177af81d659766b18b32424fa7fa7724e16605",
+    "5411c36fcc9e955634d59f4e721d74709c60be1a",
+    "5d2985972dc2e877ac095c99582302481fbf64f2",
+    "ab634b8eb396833dbfe6f518e39b2026a8e62051"
   ],
   "manifest": {
     "package": {
       "downloadUrlList": [
-        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.16.apk"
+        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.17.apk"
       ]
     },
-    "33.07.16": {
-      "versionCode": 2520,
+    "33.07.17": {
+      "versionCode": 2521,
       "changelog": [
-        "Тестовый канал обновлений через GitHub.",
-        "Исправлено отображение версии в разделе «О приложении»."
+        "Запоминание перевода для 1000 роликов после начала воспроизведения озвучки.",
+        "При повторном открытии ролика включается готовая улучшенная озвучка. Ручное отключение и досмотр удаляют отметку.",
+        "Переключатель памяти доступен по долгому нажатию на кнопку перевода."
       ]
     }
   }
