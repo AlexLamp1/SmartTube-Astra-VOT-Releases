@@ -1,23 +1,23 @@
 {
-  "version": "33.07.19",
-  "sha256": "09df89a5a55a64ad0269a418efce40ee85fd5662d2553c132753da73809ed2b3",
+  "version": "33.07.20",
+  "sha256": "ca29ee10b5a1676e9e0e2eda7cb7749ade5d5e07479d07e31a6c4b0f90ea404c",
   "parts": [
-    "579e9d4bf73460f283d49aee0695d617b8d44139",
-    "37115b33f10f1506859f95782dd5efc878a20391",
-    "fddbeff92089ec8b044e311f446ce005b697c535",
-    "c9f1733c8ba2edcc865d7683de8173f1c9f27ece"
+    "a7cd368767685d80153a687d2b1053956816e1a7",
+    "c15eb1019b3d7a08a68e9ffc2dbf046578cf16da",
+    "fa381b706186e0bf35281638554e16a206ef5101",
+    "4d8542a30f1c02fadc5d56bc9a17489a00f56eb9"
   ],
   "manifest": {
     "package": {
       "downloadUrlList": [
-        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.19.apk"
+        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.20.apk"
       ]
     },
-    "33.07.19": {
-      "versionCode": 2523,
+    "33.07.20": {
+      "versionCode": 2524,
       "changelog": [
-        "Исправлено сохранение отметки после запуска озвучки Яндекса.",
-        "При возврате к ролику сначала проверяется кеш готового перевода."
+        "Экспериментальный перевод комментариев на русский через YouTube.",
+        "Вверху комментариев нажмите «Перевести». Повторное нажатие вернёт оригинал."
       ]
     }
   }
