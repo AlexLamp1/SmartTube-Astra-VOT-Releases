@@ -1,14 +1,14 @@
 {
   "package": {
     "downloadUrlList": [
-      "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.18.apk"
+      "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.19.apk"
     ]
   },
-  "33.07.18": {
-    "versionCode": 2522,
+  "33.07.19": {
+    "versionCode": 2523,
     "changelog": [
-      "Восстановлен компонент YouTube, отсутствовавший в 33.07.17. Исправление для зависания главной, истории и подписок.",
-      "Сохранено запоминание озвучки. Исправлен переключатель в меню перевода."
+      "Исправлено сохранение отметки после запуска озвучки Яндекса.",
+      "При возврате к ролику сначала проверяется кеш готового перевода."
     ]
   }
 }
