@@ -1,0 +1,42 @@
+name: Publish signed AstraVOT APK
+on:
+  push:
+    branches: [main]
+    paths: ['publish.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: astra-apk
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble verified APK and publish atomically
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=$(jq -er .version publish.json)
+          [[ $version =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          apk="SmartTube_AstraVOT_$version.apk"
+          expected=$(jq -er .sha256 publish.json)
+          [[ $expected =~ ^[0-9a-f]{64}$ ]]
+          if [[ -f update.json ]]; then
+            jq -e --slurpfile prev update.json '.manifest[.version].versionCode > ([$prev[0][] | .versionCode // 0] | max)' publish.json
+          fi
+          tmp=$(mktemp)
+          for part in $(jq -er '.parts[]' publish.json); do
+            [[ $part =~ ^[0-9a-f]{40}$ ]]
+            gh api "repos/$GITHUB_REPOSITORY/git/blobs/$part" -H 'Accept: application/vnd.github.raw+json' >> "$tmp"
+          done
+          echo "$expected  $tmp" | sha256sum -c -
+          mv "$tmp" "$apk"
+          jq -e --arg url "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/$apk" '.manifest.package.downloadUrlList == [$url]' publish.json
+          jq '.manifest' publish.json > update.json
+          git add -- "$apk" update.json
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "SmartTube AstraVOT $version"
+          git push origin HEAD:main
