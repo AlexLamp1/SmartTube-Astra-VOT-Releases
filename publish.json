@@ -1,24 +1,23 @@
 {
-  "version": "33.07.17",
-  "sha256": "f26f4e5caa2ac40ed6774af228293c27bfc3569867c844285bc0d3522cf2f2f9",
+  "version": "33.07.18",
+  "sha256": "8ae16fb764be25119bfdfd1b275946853e73a53ba08b7011b804b9976a8617f3",
   "parts": [
-    "ca177af81d659766b18b32424fa7fa7724e16605",
-    "5411c36fcc9e955634d59f4e721d74709c60be1a",
-    "5d2985972dc2e877ac095c99582302481fbf64f2",
-    "ab634b8eb396833dbfe6f518e39b2026a8e62051"
+    "32f6fb36af57f712057d24870d0ea19cbc19e68a",
+    "bed7c71edf5d0c014174b2c5233bfc42ce4be525",
+    "a0eae4caa2d91989af2ea360e6b29fd08815b745",
+    "af6fa6753e5b2d69d4d66ffb20cfbaabe5ad071e"
   ],
   "manifest": {
     "package": {
       "downloadUrlList": [
-        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.17.apk"
+        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.18.apk"
       ]
     },
-    "33.07.17": {
-      "versionCode": 2521,
+    "33.07.18": {
+      "versionCode": 2522,
       "changelog": [
-        "Запоминание перевода для 1000 роликов после начала воспроизведения озвучки.",
-        "При повторном открытии ролика включается готовая улучшенная озвучка. Ручное отключение и досмотр удаляют отметку.",
-        "Переключатель памяти доступен по долгому нажатию на кнопку перевода."
+        "Восстановлен компонент YouTube, отсутствовавший в 33.07.17. Исправление для зависания главной, истории и подписок.",
+        "Сохранено запоминание озвучки. Исправлен переключатель в меню перевода."
       ]
     }
   }
