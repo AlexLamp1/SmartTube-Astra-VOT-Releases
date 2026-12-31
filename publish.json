@@ -1,23 +1,23 @@
 {
-  "version": "33.07.18",
-  "sha256": "8ae16fb764be25119bfdfd1b275946853e73a53ba08b7011b804b9976a8617f3",
+  "version": "33.07.19",
+  "sha256": "09df89a5a55a64ad0269a418efce40ee85fd5662d2553c132753da73809ed2b3",
   "parts": [
-    "32f6fb36af57f712057d24870d0ea19cbc19e68a",
-    "bed7c71edf5d0c014174b2c5233bfc42ce4be525",
-    "a0eae4caa2d91989af2ea360e6b29fd08815b745",
-    "af6fa6753e5b2d69d4d66ffb20cfbaabe5ad071e"
+    "579e9d4bf73460f283d49aee0695d617b8d44139",
+    "37115b33f10f1506859f95782dd5efc878a20391",
+    "fddbeff92089ec8b044e311f446ce005b697c535",
+    "c9f1733c8ba2edcc865d7683de8173f1c9f27ece"
   ],
   "manifest": {
     "package": {
       "downloadUrlList": [
-        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.18.apk"
+        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.19.apk"
       ]
     },
-    "33.07.18": {
-      "versionCode": 2522,
+    "33.07.19": {
+      "versionCode": 2523,
       "changelog": [
-        "Восстановлен компонент YouTube, отсутствовавший в 33.07.17. Исправление для зависания главной, истории и подписок.",
-        "Сохранено запоминание озвучки. Исправлен переключатель в меню перевода."
+        "Исправлено сохранение отметки после запуска озвучки Яндекса.",
+        "При возврате к ролику сначала проверяется кеш готового перевода."
       ]
     }
   }
