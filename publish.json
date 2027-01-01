@@ -1,23 +1,23 @@
 {
-  "version": "33.07.20",
-  "sha256": "ca29ee10b5a1676e9e0e2eda7cb7749ade5d5e07479d07e31a6c4b0f90ea404c",
+  "version": "33.07.21",
+  "sha256": "2310bc857e356543593286428e40cb115c4f9d56f1eaf6e48750cba675ed1c9c",
   "parts": [
-    "a7cd368767685d80153a687d2b1053956816e1a7",
-    "c15eb1019b3d7a08a68e9ffc2dbf046578cf16da",
-    "fa381b706186e0bf35281638554e16a206ef5101",
-    "4d8542a30f1c02fadc5d56bc9a17489a00f56eb9"
+    "66144efd171c37d690ae1d0c371d77296dd6ec41",
+    "af111d97b36fedff5e85b4eb97f8972e2f8fca4b",
+    "ce1b2f37c45c3a65c1b7a05cab0c35fc787fba13",
+    "16a53e4ace7b55a45a3fc42e5bf1ea359e1782c4"
   ],
   "manifest": {
     "package": {
       "downloadUrlList": [
-        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.20.apk"
+        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.21.apk"
       ]
     },
-    "33.07.20": {
-      "versionCode": 2524,
+    "33.07.21": {
+      "versionCode": 2525,
       "changelog": [
-        "Экспериментальный перевод комментариев на русский через YouTube.",
-        "Вверху комментариев нажмите «Перевести». Повторное нажатие вернёт оригинал."
+        "Ошибка одного ответа больше не останавливает перевод всей ветки.",
+        "При HTTP 400 перевод повторяется с ID комментария, если он доступен."
       ]
     }
   }
