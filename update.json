@@ -1,14 +1,14 @@
 {
   "package": {
     "downloadUrlList": [
-      "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.21.apk"
+      "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.22.apk"
     ]
   },
-  "33.07.21": {
-    "versionCode": 2525,
+  "33.07.22": {
+    "versionCode": 2526,
     "changelog": [
-      "Ошибка одного ответа больше не останавливает перевод всей ветки.",
-      "При HTTP 400 перевод повторяется с ID комментария, если он доступен."
+      "Добавлено восстановление фокуса при прокрутке комментариев с пульта.",
+      "Убрано повторное обновление текста при выключенном переводе."
     ]
   }
 }
