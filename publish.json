@@ -1,23 +1,23 @@
 {
-  "version": "33.07.21",
-  "sha256": "2310bc857e356543593286428e40cb115c4f9d56f1eaf6e48750cba675ed1c9c",
+  "version": "33.07.22",
+  "sha256": "d9fad6aede8c052979413dee25926c1a1bcb8382285c779743bcdf9bb3247143",
   "parts": [
-    "66144efd171c37d690ae1d0c371d77296dd6ec41",
-    "af111d97b36fedff5e85b4eb97f8972e2f8fca4b",
-    "ce1b2f37c45c3a65c1b7a05cab0c35fc787fba13",
-    "16a53e4ace7b55a45a3fc42e5bf1ea359e1782c4"
+    "f38a266607f17d24a5496b85f97840f60aebfb40",
+    "cee1360b80e0e262fd97f3689a1fc9eb1df53873",
+    "29192c1f762f43ea9dcd7a77e64840b5093899e1",
+    "639377479dcb3b749839abfa5f3217704b68b7b4"
   ],
   "manifest": {
     "package": {
       "downloadUrlList": [
-        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.21.apk"
+        "https://raw.githubusercontent.com/AlexLamp1/SmartTube-Astra-VOT-Releases/main/SmartTube_AstraVOT_33.07.22.apk"
       ]
     },
-    "33.07.21": {
-      "versionCode": 2525,
+    "33.07.22": {
+      "versionCode": 2526,
       "changelog": [
-        "Ошибка одного ответа больше не останавливает перевод всей ветки.",
-        "При HTTP 400 перевод повторяется с ID комментария, если он доступен."
+        "Добавлено восстановление фокуса при прокрутке комментариев с пульта.",
+        "Убрано повторное обновление текста при выключенном переводе."
       ]
     }
   }
